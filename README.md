@@ -28,13 +28,3 @@ A deliberately small AI agent for CS4680 Assignment 4. The user writes a natural
 5. Open <http://localhost:3000>.
 
 Run the automated safety tests with `npm test`.
-
-## Firebase setup
-
-The app is configured for the Firebase project `automate-9aa60`. In Firebase Console:
-
-1. Enable **Authentication > Sign-in method > Anonymous**.
-2. Create a **Cloud Firestore Standard** database.
-3. Open **Firestore Database > Rules**, paste the contents of `firestore.rules`, and click **Publish**.
-
-Notes are stored under `users/{anonymousUserId}/notes`. The anonymous sign-in is remembered by that browser, so its notes remain available when it returns. Clearing browser site data creates a new anonymous user.

@@ -38,24 +38,3 @@ The app is configured for the Firebase project `automate-9aa60`. In Firebase Con
 3. Open **Firestore Database > Rules**, paste the contents of `firestore.rules`, and click **Publish**.
 
 Notes are stored under `users/{anonymousUserId}/notes`. The anonymous sign-in is remembered by that browser, so its notes remain available when it returns. Clearing browser site data creates a new anonymous user.
-
-## Deploy on Render
-
-1. Push this folder to a public GitHub repository.
-2. In Render, choose **New > Blueprint** and connect the repository.
-3. When prompted, set `GEMINI_API_KEY` to your Google AI Studio key.
-4. Deploy and copy the generated `onrender.com` URL.
-
-Google's free Gemini tier has usage limits and may use prompts to improve Google products, so only enter non-sensitive demo content.
-
-## 1–2 minute demo script
-
-> This is Safe Notes Agent, an AI agent that turns normal language into safe actions. First, I’ll create a groceries note with milk and eggs. It appears immediately in the sidebar. I can open it, add bread, or replace its contents. The Google Gemini model converts natural language into a structured action, and Firestore saves the note privately for this user. I can also calculate 18 times 4 plus 7. Finally, I’ll delete groceries. Because delete is destructive, the app pauses for confirmation. I confirm it, and the note disappears from the sidebar. The app blocks arbitrary commands, validates every AI action, handles errors, and logs actions. This demonstrates LLM integration, prompt engineering, action execution, persistence, a web interface, and safety checks.
-
-## Submission checklist
-
-- GitHub repository URL
-- Deployed Render URL
-- 1–2 minute demo video URL
-- Submit all three through the assignment Google Form
-# safe-notes-agent
